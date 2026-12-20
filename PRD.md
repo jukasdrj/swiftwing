@@ -690,10 +690,7 @@ thumbnailView
 
 ### Appendix A: Related Documents
 
-- [US-swift.md](US-swift.md) - Detailed user stories (US-101 to US-130)
-- [findings.md](findings.md) - Technical research and decisions
-- [task_plan.md](task_plan.md) - Development task plan
-- [flutter-legacy/prd.json](flutter-legacy/prd.json) - Flutter version reference
+- [US-swift.md](.archive/docs/US-swift.md) - Detailed user stories (US-101 to US-130)
 
 ### Appendix B: Glossary
 
