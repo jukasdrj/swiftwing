@@ -155,8 +155,6 @@ Camera scans now produce AI-enriched results (not just JPEG files)
 
 **Decision Point:** Test both Vision and Talaria approaches with real book spines during Epic 4 development. Measure accuracy, speed, privacy, and offline capabilities before choosing architecture.
 
-**See:** [findings.md - iOS 26 Vision Framework](findings.md) for technical details on VNRecognizeTextRequest and Core ML 4.0 capabilities
-
 ---
 
 ## Epic 5: Polish & Interaction Details ✨

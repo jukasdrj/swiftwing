@@ -7,7 +7,7 @@
 | **Start Here** | [`/START-HERE.md`](../START-HERE.md) | Project orientation guide |
 | **Architecture** | [`architecture/`](architecture/) | Design decisions and patterns |
 | **Testing** | [`testing/`](testing/) | Test strategy and results |
-| **Guides** | [`guides/`](guides/) | User story completion guides |
+| **Guides** | [`../.archive/docs/guides/`](../.archive/docs/guides/) | User story completion guides |
 
 ## Core Documentation (Root Level)
 
@@ -46,7 +46,7 @@ docs/
 See [`.claude/rules/swift-conventions.md`](../.claude/rules/swift-conventions.md)
 
 ### Build Workflow
-See [`.claude/rules/build-workflow.md`](../.claude/rules/build-workflow.md)
+See [`AGENTS.md`](../AGENTS.md#commands) "Commands" (xcsift rule)
 
 ### Planning Requirements
 See [`.claude/rules/planning-mandatory.md`](../.claude/rules/planning-mandatory.md) (policy and workflow combined)

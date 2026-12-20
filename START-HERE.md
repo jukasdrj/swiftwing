@@ -101,7 +101,7 @@ SwiftUI Views → @Observable ViewModels → Actor Services → SwiftData
 
 - **Always pipe xcodebuild through xcsift** — never call xcodebuild directly
 - **0 errors AND 0 warnings** required — warnings are treated as errors
-- See `.claude/rules/build-workflow.md` for details
+- See [`AGENTS.md`](AGENTS.md#commands) "Commands" for the xcsift rule
 
 ---
 
